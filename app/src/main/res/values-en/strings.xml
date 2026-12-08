@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="slot_grande" formatted="false">Center (large)</string>
+    <string name="slot_pequeno_1" formatted="false">Bottom left</string>
+    <string name="slot_pequeno_2" formatted="false">Bottom center</string>
+    <string name="slot_pequeno_3" formatted="false">Bottom right</string>
+    <string name="slot_atalho_1" formatted="false">Left shortcut</string>
+    <string name="slot_atalho_2" formatted="false">Right shortcut</string>
+    <string name="cfg_cor" formatted="false">Accent color</string>
+    <string name="cfg_fonte" formatted="false">Time font</string>
+    <string name="cor_laranja" formatted="false">Orange</string>
+    <string name="cor_ciano" formatted="false">Cyan</string>
+    <string name="cor_verde" formatted="false">Green</string>
+    <string name="cor_rosa" formatted="false">Pink</string>
+    <string name="cor_roxo" formatted="false">Purple</string>
+    <string name="cor_amarelo" formatted="false">Yellow</string>
+    <string name="cor_vermelho" formatted="false">Red</string>
+    <string name="cor_azul" formatted="false">Blue</string>
+    <string name="cor_branco" formatted="false">White</string>
+    <string name="fonte_inter" formatted="false">Modern</string>
+    <string name="fonte_condensed" formatted="false">Condensed</string>
+    <string name="fonte_rounded" formatted="false">Rounded</string>
+    <string name="fonte_mono" formatted="false">Mono</string>
+    <string name="a11y_batimentos" formatted="false">Heart rate: %s bpm</string>
+</resources>

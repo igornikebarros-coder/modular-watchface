@@ -1,0 +1,9 @@
+build/
+.gradle/
+local.properties
+*.jks
+*.keystore
+password.txt
+signing.properties
+.idea/
+dist/
